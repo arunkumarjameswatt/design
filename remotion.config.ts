@@ -7,5 +7,6 @@
 
 import { Config } from "@remotion/cli/config";
 
-Config.setChromiumOpenGlRenderer("angle");
+// swangle enables software WebGL rendering on headless cloud VMs without a GPU
+Config.setChromiumOpenGlRenderer("swangle");
 Config.setVideoImageFormat("jpeg");
