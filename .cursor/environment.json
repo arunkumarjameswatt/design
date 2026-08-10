@@ -1,6 +1,6 @@
 {
   "name": "Remotion Three",
-  "install": "npm install",
+  "install": "npm ci",
   "terminals": [
     {
       "name": "remotion-studio",
