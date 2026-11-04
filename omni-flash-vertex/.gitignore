@@ -1,0 +1,5 @@
+# Never commit service account keys
+*.json
+gcp-sa*.json
+omni-flash-claude*.json
+*.b64
