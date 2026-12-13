@@ -5,9 +5,6 @@
 - Do **not** set `CLAUDE_CODE_USE_VERTEX` (that only runs Claude itself on Vertex).
 
 ## GCP side (already done)
-- Project: `<your-gcp-project-id>` (account <account-email>)
-- Service account: `<service-account-email>`
-  with `roles/aiplatform.user` and `roles/serviceusage.serviceUsageConsumer`.
 - **The key is NOT in this repo and must never be committed.**
 
 ## Claude environment (https://claude.ai/code)
