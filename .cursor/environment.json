@@ -1,0 +1,17 @@
+{
+  "name": "Remotion Three",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "remotion-studio",
+      "command": "npm run dev",
+      "description": "Remotion Studio preview server for editing and previewing compositions"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Remotion Studio",
+      "port": 3000
+    }
+  ]
+}
